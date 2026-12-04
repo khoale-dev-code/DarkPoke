@@ -2,8 +2,8 @@ import type { MetadataRoute } from 'next'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Dark Poke',
-    short_name: 'Dark Poke',
+    name: 'Rolly Poke',
+    short_name: 'Rolly Poke',
     description: 'Thẻ bài TCG chính hãng. Hunt - Trade - Collect.',
     start_url: '/',
     display: 'standalone',
