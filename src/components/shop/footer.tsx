@@ -118,9 +118,9 @@ export function SiteFooter({ settings, categories }: { settings: ShopSettings; c
       <aside className="dpf-panel" aria-labelledby="dpf-contact-title">
         <div className="dpf-panel-head">
           <h3 id="dpf-contact-title">Ghé cửa hàng</h3>
-          <a className="dpf-directions" href={MAP_LINK} target="_blank" rel="noopener noreferrer">Chỉ đường<ArrowUpRight size={14} aria-hidden="true" /></a>
+
         </div>
-        <FooterMap src={MAP_EMBED} title="Bản đồ cửa hàng Rolly Poke - Pokemon Trading Card Store" />
+
       </aside>
     </div>
     </div>
