@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/logo.png" alt="Rolly Poke" width="360">
+  <img src="" alt="Rolly Poke" width="360">
 </p>
 
 <h3 align="center">HUNT · TRADE · COLLECT</h3>
