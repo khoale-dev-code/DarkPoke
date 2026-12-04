@@ -85,7 +85,7 @@ export function HomeStorefront({ data }: { data: HomeData }) {
 
     {settings.modules.preorder ? <ProductRail id="hp-preorder" eyebrow="Sắp phát hành" title="Đặt trước bộ thẻ mới" href="/pre-order" action="Xem tất cả pre-order" items={preorders} typeNames={typeNames} variant="feature" /> : null}
 
-    <ProductRail id="hp-latest" eyebrow="Mới về kho" title="Vừa có mặt tại Dark Poke" href="/san-pham?sort=new" action="Xem sản phẩm mới" items={latest} typeNames={typeNames} tone={settings.modules.preorder && preorders.length ? 'tint' : 'plain'} />
+    <ProductRail id="hp-latest" eyebrow="Mới về kho" title="Vừa có mặt tại Rolly Poke" href="/san-pham?sort=new" action="Xem sản phẩm mới" items={latest} typeNames={typeNames} tone={settings.modules.preorder && preorders.length ? 'tint' : 'plain'} />
 
     <RecentlyViewed />
   </HomeMotionShell>
