@@ -41,7 +41,7 @@ export function HomeStorefront({ data }: { data: HomeData }) {
     {/* V14.35: the intro and quick-link block under the banner was removed; the page keeps its h1 for search engines and screen readers. */}
     <h1 id="home-title" className="sr-only">Thẻ bài chính hãng cho người sưu tầm</h1>
 
-    <ProductRail id="hp-best" eyebrow="Được chọn cho bạn" title="Bán chạy tại Dark Poke" href="/san-pham" items={products} typeNames={typeNames} />
+    <ProductRail id="hp-best" eyebrow="Được chọn cho bạn" title="Bán chạy tại Rolly Poke" href="/san-pham" items={products} typeNames={typeNames} />
 
     {lead ? <section className="hp-explore hx" aria-labelledby="hp-stories-title">
       <div className="hx-stage">
