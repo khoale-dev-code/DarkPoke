@@ -24,7 +24,7 @@ export function ContactFields() {
       <legend className="tx-label">Nhận giá trị thu mua bằng</legend>
       <div className="tx-choice-grid tx-choice-2">
         <label className="tx-choice tx-choice-icon"><input type="radio" value="cash" {...register('payout')} /><Banknote size={20} aria-hidden="true" /><span><b>Tiền mặt hoặc chuyển khoản</b><small>Nhận tiền khi hoàn tất giao dịch.</small></span></label>
-        <label className="tx-choice tx-choice-icon"><input type="radio" value="credit" {...register('payout')} /><ShoppingBag size={20} aria-hidden="true" /><span><b>Tín dụng mua hàng</b><small>Dùng để mua sản phẩm tại Dark Poke.</small></span></label>
+        <label className="tx-choice tx-choice-icon"><input type="radio" value="credit" {...register('payout')} /><ShoppingBag size={20} aria-hidden="true" /><span><b>Tín dụng mua hàng</b><small>Dùng để mua sản phẩm tại Rolly Poke.</small></span></label>
       </div>
     </fieldset>
     <label className="tx-field" htmlFor={`${id}-note`}><span className="tx-label">Lời nhắn cho shop <small>Không bắt buộc</small></span><textarea id={`${id}-note`} className="tx-input" rows={3} maxLength={1000} placeholder="Ví dụ: khung giờ tiện nghe máy, thông tin thêm về bộ sưu tập…" {...register('note')} />{errors.note ? <small className="tx-error">{errors.note.message}</small> : null}</label>
