@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/logo.png" alt="Dark Poke" width="360">
+  <img src="public/logo.png" alt="Rolly Poke" width="360">
 </p>
 
 <h3 align="center">HUNT · TRADE · COLLECT</h3>
@@ -10,11 +10,11 @@
   <img src="public/home-v14/celebration-30th.webp" alt="Pokémon TCG 30th Celebration Elite Trainer Box" width="100%">
 </p>
 
-## Dark Poke là ai
+## Rolly Poke là ai
 
-Dark Poke là cửa hàng thẻ bài sưu tầm (Trading Card Game), tập trung vào Pokémon TCG và One Piece Card Game. Chúng tôi bán sản phẩm chính hãng: từ hộp nguyên seal tới từng lá bài lẻ, cùng một không gian để cộng đồng săn thẻ, trao đổi và hoàn thiện bộ sưu tập của mình.
+Rolly Poke là cửa hàng thẻ bài sưu tầm (Trading Card Game), tập trung vào Pokémon TCG và One Piece Card Game. Chúng tôi bán sản phẩm chính hãng: từ hộp nguyên seal tới từng lá bài lẻ, cùng một không gian để cộng đồng săn thẻ, trao đổi và hoàn thiện bộ sưu tập của mình.
 
-Khẩu hiệu **Hunt · Trade · Collect** nói lên ba việc người chơi làm mỗi ngày, và Dark Poke có mặt ở cả ba:
+Khẩu hiệu **Hunt · Trade · Collect** nói lên ba việc người chơi làm mỗi ngày, và Rolly Poke có mặt ở cả ba:
 
 - **Hunt:** săn hộp mới, booster, thẻ hiếm và thẻ grading.
 - **Trade:** mang thẻ tới bán lại hoặc đổi lấy sản phẩm mới.
@@ -55,8 +55,8 @@ Khẩu hiệu **Hunt · Trade · Collect** nói lên ba việc người chơi l�
 
 ## Cộng đồng
 
-Dark Poke đồng hành cùng các giải đấu và sự kiện tại cửa hàng, như **One Piece Card Game Store Treasure Cup** tháng 12/2026. Theo dõi trang chủ để cập nhật bộ mới, lịch pre-order và sự kiện sắp tới.
+Rolly Poke đồng hành cùng các giải đấu và sự kiện tại cửa hàng, như **One Piece Card Game Store Treasure Cup** tháng 12/2026. Theo dõi trang chủ để cập nhật bộ mới, lịch pre-order và sự kiện sắp tới.
 
 ---
 
-<p align="center"><b>Dark Poke</b> · Hunt · Trade · Collect</p>
+<p align="center"><b>Rolly Poke</b> · Hunt · Trade · Collect</p>
