@@ -13,11 +13,11 @@ import { SITE_URL } from '@/lib/env'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: 'Dark Poke · Thẻ bài TCG chính hãng', template: '%s · Dark Poke' },
-  description: 'Dark Poke: săn thẻ, trao đổi, sưu tầm. Booster box, thẻ lẻ, thẻ grading Pokémon TCG, One Piece TCG, Riftbound. Pre-order có đặt cọc, thu mua thẻ.',
-  applicationName: 'Dark Poke',
+  title: { default: 'Rolly Poke · Thẻ bài TCG chính hãng', template: '%s · Rolly Poke' },
+  description: 'Rolly Poke: săn thẻ, trao đổi, sưu tầm. Booster box, thẻ lẻ, thẻ grading Pokémon TCG, One Piece TCG, Riftbound. Pre-order có đặt cọc, thu mua thẻ.',
+  applicationName: 'Rolly Poke',
   icons: { icon: '/brand/icon-192.png', apple: '/brand/apple-touch-icon.png' },
-  openGraph: { type: 'website', siteName: 'Dark Poke', locale: 'vi_VN', images: ['/brand/og.png'] }
+  openGraph: { type: 'website', siteName: 'Rolly Poke', locale: 'vi_VN', images: ['/brand/og.png'] }
 }
 
 export const viewport: Viewport = {
